@@ -1,0 +1,9 @@
+# Database file 
+*.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# PDF Folder (only send code not bills)
+invoices/
